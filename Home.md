@@ -1,1 +1,1 @@
-Welcome to the Fault-Taxonomy-for-Microservice-Based-Applications wiki!
+Welcome to the Fault Taxonomy for Microservice Based Applications wiki!
