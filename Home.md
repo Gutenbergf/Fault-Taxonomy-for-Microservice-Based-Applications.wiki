@@ -26,13 +26,12 @@ Estimated Time: 2 hours
 
 Questions:
 
-* Do you have previous (theoretical) knowledge of any fault presented in this taxonomy?
-* Do you have previous (practical) knowledge of any lack presented in this taxonomy?
-* Do you have previous (theoretical) knowledge of any microservice characteristic presented in this taxonomy?
-* Do you have previous (practical) knowledge of any microservice characteristic presented in this taxonomy?
-* Do you have previous (theoretical) knowledge of any non-functional requirement presented in this taxonomy?
-* Do you have previous (practical) knowledge of any non-functional requirement presented in this taxonomy?
-* Do you agree that the faults presented are related to microservices architecture?
-* Do you agree with the scheme for classifying faults into the categories presented in this taxonomy?
-* Do you agree with the proposed relationships between the faults and the inherent characteristics of microservices architecture presented in this taxonomy?
+* What did you think of the faults presented in this taxonomy?
+* What did you think of the microservice characteristic presented in this taxonomy?
+* What did you think of the non-functional requirement presented in this taxonomy?
+* What did you think of the scheme for classifying faults into the categories presented in this taxonomy?
+* What did you think of the proposed relationships between the faults and the inherent characteristics of microservices architecture presented in this taxonomy?
+* If you were the architect of a team and had to prioritize one microservice characteristic, which one would you prioritize?
+* If you were to participate in a microservices architecture build, which of these categories would you be most concerned about?
+* Of all the things we discussed, what to you is the most important?
 
