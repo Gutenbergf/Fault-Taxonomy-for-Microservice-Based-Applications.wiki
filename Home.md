@@ -13,7 +13,7 @@ Several studies in the literature have been handling the complexity of testing m
 
 The goal of this evaluation is to validate the taxonomy proposed in this study through a focal study conducted with experts. Below is the main information from this evaluation:
 
-Local: GReat/UFC
-Date: TBD
-Participants: 5-10
-Estimated Time: 2 hours
+Local: GReat/UFC  
+Date: TBD  
+Participants: 5-10  
+Estimated Time: 2 hours  
