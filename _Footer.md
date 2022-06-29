@@ -1,1 +1,1 @@
-Fault Taxonomy for Microservice Based Appplications | © Todos os direitos reservados.
+Fault Taxonomy for Microservice Based Appplications | Copyright © Todos os direitos reservados.
