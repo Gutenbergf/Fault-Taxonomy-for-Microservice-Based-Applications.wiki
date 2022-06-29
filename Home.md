@@ -1,4 +1,4 @@
-# Welcome to the Fault Taxonomy for Microservice Based Applications wiki!
+# Fault Taxonomy for Microservice Based Applications Wiki
 
 ## Contextualization
 
