@@ -22,7 +22,7 @@ The goal of this evaluation is to validate the taxonomy proposed in this study t
 Local: GReat/UFC  
 Date: TBD  
 Participants: 5-10  
-Estimated Time: 2 hours  
+Estimated Time: 4 hours  (2hours - Reading/ 2hours - Execution)
 
 Questions:
 
