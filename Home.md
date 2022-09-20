@@ -44,7 +44,7 @@ Date: 22/09/2022
 Participants: 6  
 Estimated Time: 4 hours  (2hours - Reading/ 2hours - Execution)
 
-### ## 4. Analysis of Results
+### 4. Analysis of Results
 
 
 
