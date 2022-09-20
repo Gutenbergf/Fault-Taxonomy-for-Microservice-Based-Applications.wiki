@@ -20,8 +20,8 @@ Reserach Questions:
 The goal of this evaluation is to validate the taxonomy proposed in this study through a focal study conducted with experts. Below is the main information from this evaluation:
 
 Local: GReat/UFC  
-Date: TBD  
-Participants: 5-10  
+Date: 22/09/2022
+Participants: 6  
 Estimated Time: 4 hours  (2hours - Reading/ 2hours - Execution)
 
 Questions:
