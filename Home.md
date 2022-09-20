@@ -19,10 +19,9 @@ Reserach Questions:
 
 The goal of this evaluation is to validate the taxonomy proposed in this study through a focal study conducted with experts. Below is the main information from this evaluation:
 
-Local: GReat/UFC  
-Date: 22/09/2022
-Participants: 6  
-Estimated Time: 4 hours  (2hours - Reading/ 2hours - Execution)
+
+### 1. Elaboration
+In this step, the questions were elaborated and the profiles of the experts were drawn
 
 Questions:
 
@@ -34,4 +33,19 @@ Questions:
 * If you were the architect of a team and had to prioritize one microservice characteristic, which one would you prioritize?
 * If you were to participate in a microservices architecture build, which of these categories would you be most concerned about?
 * Of all the things we discussed, what to you is the most important?
+
+### 2. Preparation
+In this step, the Wiki was prepared and previously made available to the experts
+### 3. Execution
+Focal Group
+
+Local: GReat/UFC  
+Date: 22/09/2022
+Participants: 6  
+Estimated Time: 4 hours  (2hours - Reading/ 2hours - Execution)
+
+### ## 4. Analysis of Results
+
+
+
 
